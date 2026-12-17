@@ -1,6 +1,6 @@
 # Hervé Gilles — Official Website
 
-Premium multi-page portfolio website for **Hervé Gilles**, French music composer, pianist and digital music creator (100K+ YouTube subscribers).
+Premium multi-page portfolio website for **Hervé Gilles**, French music composer, pianist and digital music creator (100K+ YouTube subscribers).  1
 
 > Designed & developed by **SRM卝SAMIヅ**
 
